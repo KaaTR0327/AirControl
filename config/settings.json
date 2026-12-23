@@ -1,0 +1,27 @@
+{
+  "camera": 0,
+  "resolution": "640x480",
+  "mirror": true,
+  "landmarks": true,
+  "threshold": 0.55,
+  "dominant": "Auto",
+  "mode": "Desktop",
+  "theme": "Dark",
+  "sensitivity": 1.1,
+  "smoothing": 0.65,
+  "dead_zone": 0.003,
+  "acceleration": 0.12,
+  "region": [
+    0.14,
+    0.12,
+    0.86,
+    0.88
+  ],
+  "pinch": 0.28,
+  "cooldown": 0.32,
+  "scroll_speed": 45,
+  "debounce": 0.07,
+  "double_window": 0.32,
+  "drag_hold": 0.48,
+  "palm_size": 0
+}

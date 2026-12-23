@@ -1,0 +1,31 @@
+{
+  "Desktop": {
+    "move": "move",
+    "left_click": "left_click",
+    "right_click": "right_click",
+    "double_click": "double_click",
+    "drag_start": "drag_start",
+    "scroll": "scroll",
+    "zoom": "zoom"
+  },
+  "Presentation": {
+    "move": "move",
+    "next_slide": "next_slide",
+    "previous_slide": "previous_slide",
+    "start_show": "start_show",
+    "end_show": "end_show"
+  },
+  "Media": {
+    "play_pause": "play_pause",
+    "seek_forward": "seek_forward",
+    "seek_backward": "seek_backward",
+    "volume_up": "volume_up",
+    "volume_down": "volume_down",
+    "mute": "mute"
+  },
+  "Drawing": {
+    "draw": "draw",
+    "lift": "lift",
+    "erase": "erase"
+  }
+}

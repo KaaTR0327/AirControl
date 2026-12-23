@@ -1,0 +1,14 @@
+.venv/
+.runtime/
+.tools/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+build/
+dist/
+*.spec
+*.part
+*.zip
+.vscode/
